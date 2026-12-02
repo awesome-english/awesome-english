@@ -186,7 +186,9 @@
 
 - [Wiktionary](https://en.m.wiktionary.org/wiki/Wiktionary:Main_Page) has a huge number of features such as autosuggest, pronunciation, synonyms, etymology, anagrams, and related terms, among others. It also integrates new options such as the Thesaurus, language statistics, extensive appendices, and phrasebooks.
   
-- [Thesaurus](https://thesaurus.plus) is an online platform with a simple interface providing lists of definitions, similar or opposite words, and terms. 
+- [Thesaurus](https://thesaurus.plus) is an online platform with a simple interface providing lists of definitions, similar or opposite words, and terms.
+
+- [EnglishReference](https://englishreference.com) - Free EFL learner and teacher dictionary with CEFR A1-C2 levels, collocations, common pitfalls, idioms, grammar guides, and L1 interference guides for Spanish, French, and Portuguese speakers. 
 
 - [WooordHunt](https://wooordhunt.ru/) is an Englis-Russian and Russian-English dictionary providing numerous , my favorite one, it also has some additional features such as exercises for learning words and an editor.
 
