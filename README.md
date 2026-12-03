@@ -40,6 +40,8 @@
   
 - [Playphrase](https://www.playphrase.me/#/search) - a free-to-use Web app that lets you search for specific phrases, quotes, or dialogues extracted from movies.
 
+- [English Rove Listening Practice](https://englishrove.com/listening/a-food-rescue-project/) - free, no-signup B1 English listening exercises with adjustable playback speed, a toggleable transcript, comprehension questions, and wrong-answer explanations.
+
 ## 🔸 Vocabulary
 
 - [Play Scrabble](https://playscrabble.com/) - play Scrabble on-line
