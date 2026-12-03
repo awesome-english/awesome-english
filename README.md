@@ -52,6 +52,8 @@
 
 - [Word Games](https://games.usatoday.com/category/word) - different word games on-line
 
+- [Word Ladder Game](https://getwordladder.com/) - free daily English word ladder, 79,648-word chain puzzle, and printable vocabulary worksheets
+
 ## 🔸 Pronunciation
 
 - [The Sound of English](https://pronunciationstudio.com/tsoe-epub-downloads/) - an awesome pronunciation guide, it's really the best practice book I`ve ever seen!
