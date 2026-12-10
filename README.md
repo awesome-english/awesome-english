@@ -40,6 +40,8 @@
   
 - [Playphrase](https://www.playphrase.me/#/search) - a free-to-use Web app that lets you search for specific phrases, quotes, or dialogues extracted from movies.
 
+- [Library of Alexandria – Learn English](https://libraryofalexandria.com/pages/learn-english) - classic books to read and listen to in English, side by side with your own language (25 languages), graded Easy to Challenging, with a free preview of every book.
+
 ## 🔸 Vocabulary
 
 - [Play Scrabble](https://playscrabble.com/) - play Scrabble on-line
