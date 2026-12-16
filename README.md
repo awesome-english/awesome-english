@@ -52,6 +52,8 @@
 
 - [Word Games](https://games.usatoday.com/category/word) - different word games on-line
 
+- [Word Atlas (Ciguang)](https://github.com/designfuchen/word-atlas) - 7,298 illustrated IELTS & academic English words (open-source CC BY 4.0 dataset + offline FSRS-6 iOS app)
+
 ## 🔸 Pronunciation
 
 - [The Sound of English](https://pronunciationstudio.com/tsoe-epub-downloads/) - an awesome pronunciation guide, it's really the best practice book I`ve ever seen!
