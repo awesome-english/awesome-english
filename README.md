@@ -40,6 +40,8 @@
   
 - [Playphrase](https://www.playphrase.me/#/search) - a free-to-use Web app that lets you search for specific phrases, quotes, or dialogues extracted from movies.
 
+- [WinkLingo](https://winklingo.com/en) - search spoken English phrases across 770K+ YouTube videos and 1.8M+ movie clips, with a free no-login 4-accent shadowing studio and bilingual YouTube subtitle extension.
+
 ## 🔸 Vocabulary
 
 - [Play Scrabble](https://playscrabble.com/) - play Scrabble on-line
