@@ -52,6 +52,8 @@
 
 - [Word Games](https://games.usatoday.com/category/word) - different word games on-line
 
+- [Quizoly](https://quizoly.com/fr/quiz/vocabulaire-anglais-debutant) - free multiple-choice English vocabulary quizzes (beginner, intermediate, advanced) with the instructions in French, Spanish, Italian, Portuguese or German, useful for learners who are not yet comfortable reading English; each answer can be checked, no account needed.
+
 ## 🔸 Pronunciation
 
 - [The Sound of English](https://pronunciationstudio.com/tsoe-epub-downloads/) - an awesome pronunciation guide, it's really the best practice book I`ve ever seen!
