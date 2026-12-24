@@ -62,6 +62,8 @@
 
 - [Speaking Tongue](https://speakingtongue.com/tongue-twisters-with-h/) - Tongue Twisters with different sounds
 
+- [ReadFluent](https://speakly-app.github.io/) - free browser-based reading/pronunciation trainer, no install or account needed. Paste any English text and it shows IPA + translation under every word, reads it aloud with karaoke-style highlighting, and includes speech-recognition-scored shadowing practice plus a minimal-pairs drill for sounds Vietnamese speakers commonly confuse (th/s, r/l, v/w...).
+
 ## 🔸 Grammar
 
 - [Grammarly](https://www.grammarly.com/blog/)  - useful resource with a simple explanation of grammar, writing tips, and interesting articles.
