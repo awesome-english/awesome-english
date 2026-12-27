@@ -32,6 +32,8 @@
 
 - [English Central](https://www.englishcentral.com) - practise listening, speaking and spelling by watching videos and filling the gaps.
 
+- [English Dictation](https://englishdictation.org) - free online dictation practice: play audio, type what you hear, and get instant scoring to train listening and spelling.
+
 - [NYT reading](https://www.nytimes.com/spotlight/vocabulary-quizzes) - test your vocabulary and reading comprehension with quizes based on the The New York Times articles.
   
   Here you can see how English is spoken by real people and in context. I like both sources to check the context of use of a word or phrase in different authentic videos, movies, and series.
