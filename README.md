@@ -137,6 +137,8 @@
 - [Ororo TV](https://ororo.tv/en)- watch movies with subtitles, and save new words right into your list.
   
 - [Puzzle English](https://puzzle-english.com/) is a tool to learn English without tutors for those who have basic knowledge of the language.
+  
+- [Lingo Arena](https://lingo-arena.com/) - an English learning app (CEFR A1-C2; also French and Japanese) with level-matched vocabulary and grammar practice, AI explanations for every question, listening, speaking, reading and writing practice, and real-time conversation by text or hands-free voice with corrections.
 
 ## 🔸  Courses 
 
