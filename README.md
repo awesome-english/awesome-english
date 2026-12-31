@@ -40,6 +40,8 @@
   
 - [Playphrase](https://www.playphrase.me/#/search) - a free-to-use Web app that lets you search for specific phrases, quotes, or dialogues extracted from movies.
 
+- [XO English](https://www.xoenglish.com/tools/english-pronunciation-movies/) - a free, no-login audiovisual corpus indexing 4.94M timestamped lines across 29 TV series, 518 films, 6,523 TED Talks, and 1,197 classic books for unlimited movie-clip pronunciation, phrase search, and register comparison.
+
 ## 🔸 Vocabulary
 
 - [Play Scrabble](https://playscrabble.com/) - play Scrabble on-line
