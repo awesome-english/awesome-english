@@ -137,6 +137,7 @@
 - [Ororo TV](https://ororo.tv/en)- watch movies with subtitles, and save new words right into your list.
   
 - [Puzzle English](https://puzzle-english.com/) is a tool to learn English without tutors for those who have basic knowledge of the language.
+- [Beeblio](https://beebl.io/) - a reader that generates short stories, dialogues and articles built around words you already know, with a few new words each time. Tap a word for its meaning in context and audio; saved words go into spaced repetition. You can also paste your own text to grade or simplify it to your level.
 
 ## 🔸  Courses 
 
